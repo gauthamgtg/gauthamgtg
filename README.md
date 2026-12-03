@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/gauthamgtg](https://github.com/gauthamgtg)
 
-- 📝 Portfolio - [https://gauthamgtg.github.io/portfolio/](https://gauthamgtg.github.io/portfolio/)
+- 📝 Portfolio - [https://gautham-mahadevan.vercel.app](https://gautham-mahadevan.vercel.app/)
   
 - 💬 Ask me about **SQL, Tableau, PowerBI, Python, Streamlit, Github, Powerpoint and Excel**
 
